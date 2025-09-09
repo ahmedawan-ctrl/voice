@@ -5,10 +5,11 @@ uvicorn[standard]==0.24.0
 
 # FastRTC for real-time WebRTC communication
 fastrtc==0.0.18
-gradio==4.8.0
+gradio>=4.44.0
 
 # Moshi voice AI model
-moshi[mlx] @ git+https://github.com/kyutai/moshi.git#egg=moshi&subdirectory=moshi
+moshi
+sentencepiece>=0.2.0
 
 # PyTorch for GPU support (if not using MLX)
 torch>=2.1.0
@@ -16,7 +17,7 @@ torchaudio>=2.1.0
 torchvision>=0.16.0
 
 # NumPy for audio processing
-numpy>=1.24.0
+numpy>=2.0.2
 
 # Environment and utilities
 python-dotenv>=1.0.0
@@ -25,9 +26,9 @@ python-multipart>=0.0.6
 # Optional: For GPU acceleration on Apple Silicon
 # mlx>=0.5.0 (installed with moshi[mlx])
 
-# Optional: Enhanced audio processing
-# librosa>=0.10.0
-# soundfile>=0.12.0
+# Enhanced audio processing
+librosa>=0.10.0
+soundfile>=0.12.0
 
 # Development and testing
 pytest>=7.4.0
